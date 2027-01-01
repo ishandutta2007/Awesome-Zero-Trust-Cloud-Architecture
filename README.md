@@ -54,28 +54,28 @@ The global Zero Trust security and SASE (Secure Access Service Edge) market is e
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Headscale](https://github.com/juanfont/headscale)** [![GitHub stars](https://img.shields.io/github/stars/juanfont/headscale?style=social&color=white)](https://github.com/juanfont/headscale/stargazers)  
+- **[Headscale](https://github.com/juanfont/headscale)** [![GitHub_Stars](https://img.shields.io/github/stars/juanfont/headscale?style=social&color=white)](https://github.com/juanfont/headscale/stargazers)  
   Self-hosted, open-source implementation of the Tailscale control server—enables WireGuard mesh networking with ACLs without Tailscale's hosted coordination plane. **Best for:** teams wanting Tailscale-compatible mesh networking on their own infrastructure.
 
-- **[NetBird](https://github.com/netbirdio/netbird)** [![GitHub stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers)  
+- **[NetBird](https://github.com/netbirdio/netbird)** [![GitHub_Stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers)  
   Open-source zero-trust networking platform built on WireGuard—combines peer-to-peer encrypted tunnels, SSO/MFA integration, and granular network ACLs with a self-hostable management plane. **Best for:** teams wanting an all-in-one WireGuard-based ZTNA overlay.
 
-- **[Authelia](https://github.com/authelia/authelia)** [![GitHub stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
+- **[Authelia](https://github.com/authelia/authelia)** [![GitHub_Stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
   Open-source authentication and authorization server with FIDO2 WebAuthn, 2FA, and OpenID Connect—companion for reverse proxies like Traefik, NGINX, and Caddy. **Best for:** teams building a self-hosted zero-trust stack around existing proxies.
 
-- **[Teleport](https://github.com/gravitational/teleport)** [![GitHub stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+- **[Teleport](https://github.com/gravitational/teleport)** [![GitHub_Stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
   Open-source identity-aware, certificate-based access plane for SSH, Kubernetes, databases, and internal web apps—eliminating static credentials and VPNs. **Best for:** platform and DevOps teams securing multi-cloud infrastructure access.
 
-- **[Nebula](https://github.com/slackhq/nebula)** [![GitHub stars](https://img.shields.io/github/stars/slackhq/nebula?style=social&color=white)](https://github.com/slackhq/nebula/stargazers)  
+- **[Nebula](https://github.com/slackhq/nebula)** [![GitHub_Stars](https://img.shields.io/github/stars/slackhq/nebula?style=social&color=white)](https://github.com/slackhq/nebula/stargazers)  
   Scalable, open-source overlay networking tool created at Slack—uses mutual-TLS-style cryptographic certificates and decentralized lighthouse discovery for host-to-host zero-trust connectivity. **Best for:** engineering teams needing a lightweight, high-performance encrypted mesh across clouds.
 
-- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
+- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub_Stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
   Identity-aware reverse proxy providing clientless BeyondCorp-style access to internal web apps—enforces per-request authorization against OIDC/SAML identity providers. **Best for:** teams wanting Zero Trust access to HTTP applications without a full SASE platform.
 
-- **[OpenZiti](https://github.com/openziti/ziti)** [![GitHub stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
+- **[OpenZiti](https://github.com/openziti/ziti)** [![GitHub_Stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
   Open-source zero-trust networking fabric (Apache 2.0)—provides cryptographic identity for every participant, "dark services" that never listen publicly, three deployment models (network, host, embedded SDK), and real-time policy revocation. **Best for:** teams wanting a fully self-hosted zero-trust fabric for brownfield and greenfield applications.
 
-- **[Octelium](https://github.com/octelium/octelium)** [![GitHub stars](https://img.shields.io/github/stars/octelium/octelium?style=social&color=white)](https://github.com/octelium/octelium/stargazers)  
+- **[Octelium](https://github.com/octelium/octelium)** [![GitHub_Stars](https://img.shields.io/github/stars/octelium/octelium?style=social&color=white)](https://github.com/octelium/octelium/stargazers)  
   **Fully open-source, self-hosted unified zero-trust secure access platform**—combines **VPN-like client access over WireGuard/QUIC** with **clientless BeyondCorp access** [citation:11]. **Per-request ABAC** using **CEL and OPA**—policy-as-code, no "admin" user, zero standing privileges by default [citation:11]. **No proprietary cloud control plane**—designed for single-tenant self-hosting on Kubernetes [citation:11]. **Best for:** teams wanting a unified ZTNA/BeyondCorp platform that self-hosts on Kubernetes.
 
 **Frameworks for building custom systems**: For **a fully self-hosted unified zero-trust platform with client and clientless access**, **Octelium** provides per-request ABAC using CEL and OPA with no proprietary control plane—self-hosting on Kubernetes [citation:11]. For **a fully self-hosted zero-trust fabric with cryptographic identity for every participant**, **OpenZiti** provides dark-by-default connectivity, three deployment models, and real-time policy revocation—all under Apache 2.0. For **clientless access to HTTP applications**, **Pomerium** provides per-request OIDC/SAML authorization. **No open-source project matches Zscaler's three-plane architecture with isolated control/data/logging planes** [citation:1], **Cloudflare's anycast-based local inspection** [citation:2], or **Cato's purpose-built global backbone with no hyperscaler dependency** [citation:5]—those are commercial private backbone capabilities.
