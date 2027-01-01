@@ -1,6 +1,6 @@
 # Awesome-Zero-Trust-Cloud-Architecture
 
-# Top Zero Trust Cloud Architecture Ecosystem
+## Top Zero Trust Cloud Architecture Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on SASE Convergence, Multi-Plane Cloud Design & Self-Hosted Zero Trust Platforms*  
